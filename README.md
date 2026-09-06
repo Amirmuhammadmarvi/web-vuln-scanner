@@ -114,11 +114,11 @@ python3 cli.py --url "http://testsite.com/page?id=1" \
   SCAN REPORT
 ══════════════════════════════════════════════
   Target : http://testsite.com/page?id=1
-  Time   : 2025-05-04 17:00:00
+  Time   : 2026-08-14 17:00:00
   Total  : 2 vulnerability(s) found
 ══════════════════════════════════════════════
 
-[+] Report saved → reports/scan_20250504_170000.json
+[+] Report saved → reports/scan_20260814_170000.json
 ```
 
 ---
